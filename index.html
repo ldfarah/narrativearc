@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Narrative Arc | Strategic Communications for Nonprofits</title>
-  <meta name="description" content="Narrative Arc is a strategic communications consultancy helping nonprofits turn complex missions into clear, persuasive stories.">
+  <title>Narrative Arc | Fractional Leadership &amp; Strategic Communications</title>
+  <meta name="description" content="Narrative Arc partners with nonprofits, foundations and mission-driven organizations through fractional communications leadership, narrative strategy and strategic initiatives.">
+  <meta property="og:title" content="Narrative Arc | Strategy, Communications &amp; Social Impact">
+  <meta property="og:description" content="Senior strategic expertise for mission-driven organizations. Fractional leadership, strategic projects and executive advisory.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --gold: #C4A06E;
-      --gold-dark: #9C7A48;
+      --gold-dark: #79582e;
       --ink: #2B2B2B;
       --muted: #666666;
       --rule: #E8E2D8;
@@ -28,7 +31,9 @@
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--gold-dark); }
+    a { color: #79582e; }
+    :focus-visible { outline: 2px solid #79582e; outline-offset: 5px; }
+    section[id] { scroll-margin-top: 76px; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
 
     /* Header */
@@ -61,12 +66,12 @@
     h1 { font-weight: 300; font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.1; margin-bottom: 26px; }
     .lede { font-size: 1.2rem; font-weight: 300; color: #444; max-width: 560px; margin-bottom: 38px; }
     .btn {
-      display: inline-block; background: var(--gold); color: #fff;
+      display: inline-block; background: #79582e; color: #fff;
       padding: 14px 30px; font-weight: 600; font-size: 0.9rem;
       letter-spacing: 0.06em; text-decoration: none; border-radius: 2px;
       transition: background 0.2s;
     }
-    .btn:hover { background: var(--gold-dark); }
+    .btn:hover { background: #60431f; }
 
     /* Sections */
     section { padding: 96px 0; }
@@ -85,6 +90,18 @@
     .card h3 { font-size: 1.15rem; font-weight: 500; line-height: 1.35; margin-bottom: 12px; }
     .card p { color: #555; font-size: 0.95rem; }
 
+    .feature { padding: 32px; border-left: 3px solid var(--gold); background: #fff; margin-bottom: 32px; }
+    .feature h3 { font-size: 1.45rem; font-weight: 500; margin-bottom: 12px; }
+    .feature p { max-width: 800px; color: #444; }
+    .feature p + p { margin-top: 12px; }
+    .metric { font-size: 2.1rem; font-weight: 300; color: #79582e; line-height: 1.15; margin-bottom: 16px; }
+    .card a { display: inline-block; margin-top: 16px; font-size: .9rem; font-weight: 600; }
+    .card p + p { margin-top: 12px; }
+    .work { row-gap: 28px; }
+    .engagement { border-top: 1px solid var(--rule); padding: 28px 0; }
+    .engagement h3 { font-size: 1.2rem; margin-bottom: 8px; font-weight: 600; }
+    .engagement p { color: #444; }
+    .contact .secondary { display: block; margin-top: 18px; }
     .about { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; align-items: start; }
     .about .pull { font-weight: 300; font-size: 1.6rem; line-height: 1.4; color: var(--muted); border-left: 2px solid var(--gold); padding-left: 24px; }
     .about p + p { margin-top: 18px; }
@@ -100,7 +117,11 @@
     footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
     @media (max-width: 820px) {
-      nav { display: none; }
+      header .wrap { height: auto; min-height: 68px; padding-top: 12px; padding-bottom: 12px; gap: 8px; flex-wrap: wrap; }
+      nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+      nav a { margin-left: 0; font-size: .82rem; }
+      section[id] { scroll-margin-top: 120px; }
+      .feature { padding: 24px; }
       .hero { padding: 80px 0 90px; }
       .hero .arc { width: 380px; height: 380px; right: -180px; opacity: 0.5; }
       .services, .work, .about { grid-template-columns: 1fr; }
@@ -116,6 +137,7 @@
       <a href="#" class="logo">Narrative Arc</a>
       <nav>
         <a href="#services">Services</a>
+        <a href="#engagements">Engagements</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -129,9 +151,9 @@
       </svg>
       <div class="wrap">
         <div class="hero-inner">
-          <p class="eyebrow">Strategic communications for nonprofits</p>
+          <p class="eyebrow">Strategy · Communications · Social impact</p>
           <h1>Compelling stories.<br>Social impact.</h1>
-          <p class="lede">Narrative Arc helps mission-driven organizations turn complex work into clear, persuasive narratives that move funders, partners and communities to act.</p>
+          <p class="lede">Narrative Arc partners with nonprofits, foundations and mission-driven organizations to shape strategy, lead communications and turn complex ideas into meaningful action.</p>
           <a href="#contact" class="btn">Start a conversation</a>
         </div>
       </div>
@@ -139,56 +161,57 @@
 
     <section id="services" class="alt">
       <div class="wrap">
-        <h2>What we do</h2>
-        <p class="section-intro">End-to-end support, from shaping the core message to delivering the materials that carry it, all grounded in data and built for the audiences that matter most to you.</p>
+        <h2>Senior expertise. Flexible engagement.</h2>
+        <p class="section-intro">For organizations that need experienced strategic leadership without necessarily needing a full-time executive. We bring clarity to complex work, build alignment and help teams deliver on their mission.</p>
+        <div class="feature">
+          <p class="eyebrow">Our core offering</p>
+          <h3>Fractional Communications &amp; Strategy Leadership</h3>
+          <p>An ongoing partnership with senior leadership: setting communications priorities, shaping organizational narratives, advising executives and guiding high-impact initiatives. Embedded expertise that complements your existing team.</p>
+          <p><a href="#engagements">Explore ways to work together</a></p>
+        </div>
         <div class="services">
-          <div class="service">
-            <h3>Messaging Architecture</h3>
-            <p>Messaging frameworks designed to resonate with your target audiences and drive tangible action.</p>
-          </div>
-          <div class="service">
-            <h3>Narrative Development</h3>
-            <p>Unique, authentic stories, from discovery interviews to finished copy for newsletters, social and the web.</p>
-          </div>
-          <div class="service">
-            <h3>Grant Writing &amp; Research</h3>
-            <p>Grant applications that pair powerful storytelling with meaningful metrics, researched and delivered on deadline.</p>
-          </div>
-          <div class="service">
-            <h3>Data Insights &amp; Reporting</h3>
-            <p>Impact reports and data-driven insights that prove the value of your work.</p>
-          </div>
-          <div class="service">
-            <h3>Executive &amp; Crisis Communications</h3>
-            <p>Executive statements, press releases and crisis communication plans for the moments that count.</p>
-          </div>
-          <div class="service">
-            <h3>Website &amp; Fundraising Materials</h3>
-            <p>Website content and fundraising collateral that make your case clearly and consistently.</p>
-          </div>
+          <div class="service"><h3>Organizational Narrative &amp; Positioning</h3><p>Messaging architecture, brand strategy and audience insights that clarify your organization's purpose and make its work compelling.</p></div>
+          <div class="service"><h3>Executive Communications &amp; Visibility</h3><p>Trusted counsel, thought leadership, earned media strategy and sensitive communications during moments of change.</p></div>
+          <div class="service"><h3>Strategic Initiatives &amp; Innovation</h3><p>Research, stakeholder alignment and cross-functional leadership to move complex initiatives from concept to execution.</p></div>
+          <div class="service"><h3>Storytelling &amp; Capacity Building</h3><p>Organization-wide storytelling frameworks, interview tools, training and practical resources that strengthen teams over time.</p></div>
+          <div class="service"><h3>Funding Narratives &amp; Coalition Strategy</h3><p>Persuasive cases for support, grant strategy and research, grounded in evidence and aligned with funders and partners.</p></div>
+          <div class="service"><h3>Impact Communications</h3><p>Impact reports, digital experiences and fundraising communications that connect measurable results to the people and communities behind them.</p></div>
         </div>
       </div>
     </section>
 
+    <section id="engagements">
+      <div class="wrap">
+        <h2>Ways to work together</h2>
+        <p class="section-intro">Choose the level of partnership that makes sense for your organization, from sustained leadership to a focused strategic initiative.</p>
+        <div class="engagement"><h3>Ongoing Fractional Leadership</h3><p>A recurring partnership for organizations seeking senior communications and strategy leadership. Together we define priorities, scope and a regular cadence for executive counsel, strategic oversight and selected execution.</p></div>
+        <div class="engagement"><h3>Strategic Project Engagements</h3><p>Focused partnerships around a defined challenge or opportunity, such as a narrative refresh, a storytelling system, an impact campaign or a complex funding initiative.</p></div>
+        <div class="engagement"><h3>Executive Advisory</h3><p>Ongoing, lighter-touch strategic counsel for executives and communications leaders who benefit from an experienced sounding board and independent perspective.</p></div>
+        <a href="#contact" class="btn">Discuss a partnership</a>
+      </div>
+    </section>
 
-    <section id="about">
+    <section id="about" class="alt">
       <div class="wrap about">
-        <p class="pull">Nearly 20 years at the intersection of technology, innovation and storytelling.</p>
+        <p class="pull">More than 20 years at the intersection of technology, innovation, storytelling and social impact.</p>
         <div>
-          <p>Narrative Arc was founded by <strong>Leyla Farah</strong>, who previously led the Storytelling team at Salesforce.org, orchestrating internal, external and executive communications across a global network of nonprofit and education leaders.</p>
+          <h2>Meet the founder</h2>
+          <p>Narrative Arc was founded by <strong>Leyla Farah</strong>, a former Senior Director of Storytelling at Salesforce.org, where she led a global team responsible for internal, external and executive communications. Her experience spans innovation strategy at Salesforce Ignite, entrepreneurship, nonprofit consulting and executive advisory work.</p>
+          <p>Leyla holds a J.D. from UC Berkeley School of Law and brings experience in nonprofit and foundation governance, including service as a University of Oregon Foundation trustee. She is also a published author and entrepreneur.</p>
           <p>Today she partners with nonprofit leaders directly, drawing on a trusted network of collaborators in impact measurement, strategy and writing when a project calls for it. Based in Southern California and working with organizations everywhere.</p>
+          <p><a href="https://www.linkedin.com/in/ldfarah/">Connect with Leyla on LinkedIn</a></p>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact alt">
+    <section id="contact" class="contact">
       <svg class="arc-sm" viewBox="0 0 200 200" aria-hidden="true">
         <path d="M 38 40 A 80 80 0 1 1 72 178" fill="none" stroke="var(--gold)" stroke-width="0.8" />
       </svg>
       <div class="wrap inner">
-        <h2>Let's tell your story</h2>
-        <p class="section-intro">Flexible engagements, from occasional support to ongoing partnership, shaped around your goals and budget.</p>
-        <a href="mailto:ldfarah@yahoo.com" class="btn">Get in touch</a>
+        <h2>What are you working toward?</h2>
+        <p class="section-intro">Whether you are looking for an ongoing strategic partner or navigating a pivotal initiative, let’s explore how Narrative Arc can help your organization get there.</p>
+        <a href="mailto:ldfarah@yahoo.com?subject=Narrative%20Arc%20partnership%20inquiry" class="btn">Get in touch</a>
       </div>
     </section>
   </main>
@@ -196,7 +219,7 @@
   <footer>
     <div class="wrap">
       <span>&copy; <span id="yr">2026</span> Narrative Arc</span>
-      <span>Strategic communications for nonprofits</span>
+      <span>Strategic communications &amp; fractional leadership</span>
     </div>
   </footer>
 
